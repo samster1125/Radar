@@ -1,0 +1,12 @@
+../Core/Src/main.c:159:6:SystemClock_Config	120	static,ignoring_inline_asm
+../Core/Src/main.c:502:6:readFromHostPC	16	static
+../Core/Src/main.c:523:6:readFromBT	16	static
+../Core/Src/main.c:549:6:sendCommandToBT	24	static
+../Core/Src/main.c:647:6:delay_us	16	static
+../Core/Src/main.c:654:10:micros	0	static
+../Core/Src/main.c:659:7:HCSR04_Read	24	static
+../Core/Src/main.c:581:6:Servo_SetAngle	312	static
+../Core/Src/main.c:629:6:Servo_SmoothMove.part.0	8	static
+../Core/Src/main.c:629:6:Servo_SmoothMove	8	static
+../Core/Src/main.c:102:5:main	96	static,ignoring_inline_asm
+../Core/Src/main.c:705:6:Error_Handler	0	static,ignoring_inline_asm
